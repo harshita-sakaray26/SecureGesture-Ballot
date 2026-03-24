@@ -1,0 +1,25 @@
+# Python cache files
+__pycache__/
+*.pyc
+*.pyo
+*.pyd
+
+# Virtual environment
+venv/
+
+# Databases (optional, include only if needed)
+*.db
+
+# Numpy / temporary data files
+*.npy
+
+# Logs
+*.log
+
+# OS files
+.DS_Store
+Thumbs.db
+
+# IDE files (VSCode, PyCharm, etc.)
+.vscode/
+.idea/
